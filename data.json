@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-10 15:45:23 KST",
-  "updatedTime": "15:45",
+  "updatedAt": "2026-12-10 15:50:20 KST",
+  "updatedTime": "15:50",
   "kospi": {
     "price": 5351.09,
     "change": 90.21,
@@ -15,13 +15,13 @@
     },
     "nasdaq": {
       "name": "나스닥 선물",
-      "price": 26552.0,
+      "price": 26551.5,
       "pct": -1.24
     },
     "fx": {
       "name": "원/달러 환율",
-      "price": 1320.0,
-      "pct": 0.16
+      "price": 1320.28,
+      "pct": 0.18
     },
     "vix": {
       "name": "공포지수(VIX)",
@@ -60,23 +60,23 @@
     },
     "oil": {
       "name": "WTI 유가",
-      "price": 82.11,
-      "pct": 0.12
+      "price": 82.12,
+      "pct": 0.13
     },
     "copper": {
       "name": "구리",
       "price": 5.62,
-      "pct": -0.69
+      "pct": -0.73
     },
     "gold": {
       "name": "금",
-      "price": 3799.4,
-      "pct": -0.06
+      "price": 3797.7,
+      "pct": -0.11
     },
     "kospi": {
       "name": "코스피",
-      "price": 5368.64,
-      "pct": 2.05
+      "price": 5351.99,
+      "pct": 1.73
     },
     "ewy": {
       "name": "한국ETF(MSCI)",
@@ -222,39 +222,39 @@
         "label": "시장 우호 → 완화",
         "drivers": [
           {
-            "k": "매크로",
+            "k": "레짐 가중(상승추세)",
             "v": 2.0
           },
           {
-            "k": "레짐 가중(상승추세)",
-            "v": 1.5
+            "k": "매크로",
+            "v": 2.0
           },
           {
             "k": "MACD",
             "v": 1
           },
           {
-            "k": "OBV",
-            "v": 1
+            "k": "MFI",
+            "v": -1
           }
         ]
       },
       "scoreDrivers": [
         {
-          "k": "매크로",
+          "k": "레짐 가중(상승추세)",
           "v": 2.0
         },
         {
-          "k": "레짐 가중(상승추세)",
-          "v": 1.5
+          "k": "매크로",
+          "v": 2.0
         },
         {
           "k": "MACD",
           "v": 1
         },
         {
-          "k": "OBV",
-          "v": 1
+          "k": "MFI",
+          "v": -1
         }
       ],
       "macro": {
@@ -272,7 +272,9 @@
           "OBV 상승(매집)",
           "매크로 +2.0"
         ],
-        "sell": []
+        "sell": [
+          "MFI 61 높음"
+        ]
       },
       "contrarian": "",
       "profitTaking": "",
@@ -297,18 +299,18 @@
       "eps": 261625,
       "bps": 433826,
       "boll": {
-        "upper": 1354266,
-        "mid": 1184650,
-        "lower": 1015034,
-        "position": 76
+        "upper": 1353663,
+        "mid": 1184450,
+        "lower": 1015237,
+        "position": 75
       },
       "atr": {
         "atr": 95429,
-        "pct": 7.5
+        "pct": 7.53
       },
       "atrStopLoss": 1077142,
       "cmf": {
-        "value": -0.142,
+        "value": -0.151,
         "comment": "분산 우세 (조용한 이탈)"
       },
       "cmfBars": [
@@ -331,24 +333,24 @@
         -0.31,
         1.0,
         -0.79,
-        -0.29
+        -0.42
       ],
       "suggestedPrice": 1268000,
       "suggestedLabel": "매수 추천가",
       "targetPrice": 1369440,
       "targetPrice2": 1265667,
       "stopLoss": 1218333,
-      "rsi": 51.9,
+      "rsi": 51.7,
       "rsiComment": "중립",
-      "macd": -1.364,
-      "macdSignal": -3.404,
-      "macdHist": 2.04,
+      "macd": -1.394,
+      "macdSignal": -3.42,
+      "macdHist": 2.026,
       "macdComment": "골든크로스 — 상승 모멘텀",
-      "stoch": 61.1,
+      "stoch": 60.1,
       "stochComment": "중립",
       "stochRsi": {
-        "k": 73.1,
-        "d": 71.5,
+        "k": 72.8,
+        "d": 71.4,
         "signal": "중립",
         "comment": "K 73 / D 71"
       },
@@ -364,9 +366,9 @@
         "comment": "구름대 내부 — 방향성 미정"
       },
       "cci": {
-        "value": 76.9,
+        "value": 75.8,
         "signal": "중립",
-        "comment": "중립(77)"
+        "comment": "중립(76)"
       },
       "psar": {
         "psar": 1165015,
@@ -376,9 +378,9 @@
         "nearFlip": false
       },
       "valueSurge": {
-        "ratio": 0.65,
+        "ratio": 1.09,
         "surge": false,
-        "comment": "거래대금 평이 (0.7배)"
+        "comment": "거래대금 평이 (1.1배)"
       },
       "cautiousEntry": {
         "entry": false,
@@ -392,9 +394,9 @@
         "color": "",
         "title": ""
       },
-      "wr": -38.9,
+      "wr": -39.9,
       "wrComment": "중립",
-      "mfi": 59.7,
+      "mfi": 61.0,
       "mfiComment": "중립",
       "adx": {
         "adx": 30.5,
@@ -403,11 +405,11 @@
         "strength": "강한 추세"
       },
       "obv": {
-        "obv": -6630733,
-        "slope": 4.1,
+        "obv": -5025056,
+        "slope": 27.3,
         "trend": "상승"
       },
-      "vwap": 1269721,
+      "vwap": 1270165,
       "pivot": {
         "p": 1236667,
         "r1": 1247333,
@@ -415,9 +417,9 @@
         "s1": 1218333,
         "s2": 1207667
       },
-      "sma5": 1251600,
-      "sma20": 1184650,
-      "sma60": 1400900,
+      "sma5": 1250800,
+      "sma20": 1184450,
+      "sma60": 1400833,
       "patterns": [],
       "contra": {
         "signals": [],
@@ -425,13 +427,13 @@
         "strength": 0
       },
       "fg": {
-        "score": 57,
+        "score": 58,
         "label": "중립",
         "color": "#9ab"
       },
       "ft": "외국인 5일 연속 순매도",
       "fc": "외국인 -527,278주 · 기관 -234,521주 (12/09 기준)",
-      "volRatio": 0.62,
+      "volRatio": 1.03,
       "investor": {
         "foreign": -527278,
         "institution": -234521,
@@ -529,17 +531,17 @@
       "creditRatio": 0,
       "weekly": {
         "opinion": "중립",
-        "rsi": 44.7,
-        "macd": -7.641,
-        "macdSignal": -3.279,
-        "comment": "주봉 RSI 44.7 · MACD 데드크로스"
+        "rsi": 44.6,
+        "macd": -7.691,
+        "macdSignal": -3.294,
+        "comment": "주봉 RSI 44.6 · MACD 데드크로스"
       },
       "monthly": {
         "opinion": "중립",
-        "rsi": 56.1,
+        "rsi": 56.0,
         "macd": null,
         "macdSignal": null,
-        "comment": "주봉 RSI 56.1 · MACD -",
+        "comment": "주봉 RSI 56.0 · MACD -",
         "timeframe": "월봉"
       },
       "relativeStrength": {
@@ -557,8 +559,8 @@
       },
       "volSurge": {
         "surge": false,
-        "ratio": 0.62,
-        "comment": "거래량 평이 (0.62x)"
+        "ratio": 1.03,
+        "comment": "거래량 평이 (1.03x)"
       },
       "news": [],
       "dart": [
@@ -599,7 +601,7 @@
         }
       ],
       "basis": [
-        "RSI 51.9 · Williams%R -38.9 · MFI 59.7 — 지표 중립권",
+        "RSI 51.7 · Williams%R -39.9 · MFI 61.0 — 지표 중립권",
         "외국인 -527,278주 · 기관 -234,521주 · OBV 상승",
         "주봉 중립 · 30%"
       ],
@@ -611,9 +613,9 @@
       ],
       "noChart": false,
       "nxt": {
-        "nxtPrice": 1263000,
+        "nxtPrice": 1265000,
         "closePrice": 1268000,
-        "nxtChgPct": -0.39,
+        "nxtChgPct": -0.24,
         "status": "OPEN",
         "session": "AFTER_MARKET"
       },
@@ -628,8 +630,8 @@
       "changePct": 2.47,
       "high52w": 374500,
       "low52w": 102700,
-      "opinion": "중립",
-      "score": 3,
+      "opinion": "매수",
+      "score": 5,
       "source": "네이버 금융",
       "intradayFlow": null,
       "micro": null,
@@ -657,13 +659,12 @@
         182400,
         186900
       ],
-      "nuance": "관찰 구간 (소량만)",
+      "nuance": "",
       "buyTrack": {
-        "type": "early",
-        "label": "선취 매수",
-        "size": "1/3 물량",
-        "desc": "선행 신호 2개 결집 — 손절가 180,300원 필수",
-        "stopLoss": 180300
+        "type": "confirm",
+        "label": "확인 매수",
+        "size": "계획 물량",
+        "desc": "합산 +5점 ≥ 문턱 5 (시장 우호 → 완화)"
       },
       "buyThreshold": {
         "buy": 5,
@@ -675,15 +676,15 @@
             "v": 4
           },
           {
-            "k": "OBV",
-            "v": -2
-          },
-          {
             "k": "매크로",
             "v": 2.0
           },
           {
             "k": "MACD",
+            "v": 1
+          },
+          {
+            "k": "OBV",
             "v": 1
           }
         ]
@@ -694,15 +695,15 @@
           "v": 4
         },
         {
-          "k": "OBV",
-          "v": -2
-        },
-        {
           "k": "매크로",
           "v": 2.0
         },
         {
           "k": "MACD",
+          "v": 1
+        },
+        {
+          "k": "OBV",
           "v": 1
         }
       ],
@@ -719,10 +720,9 @@
         "buy": [
           "상승 다이버전스",
           "MACD 상승(골든)",
-          "매크로 +2.0"
+          "OBV 상승(매집)"
         ],
         "sell": [
-          "OBV 하락(분산)",
           "일목 매도"
         ]
       },
@@ -732,7 +732,7 @@
       "turnover": "",
       "chaseWarning": "",
       "marketBrake": "",
-      "flowRead": "신호는 중립이고 외국인은 이탈 중이에요. │ 서두르지 말고 수급 방향 전환을 확인 후 대응.",
+      "flowRead": "기술적으론 매수 신호지만 외국인은 5일째 이탈 중이에요. │ 주가 상승의 지속성이 의심되니 추격 말고 보수적으로.",
       "tradedAt": "2026-12-10",
       "fairValue": 462857,
       "fairValueGap": 147.6,
@@ -749,18 +749,18 @@
       "eps": 31809,
       "bps": 92903,
       "boll": {
-        "upper": 206486,
-        "mid": 188455,
-        "lower": 170424,
-        "position": 49
+        "upper": 206433,
+        "mid": 188390,
+        "lower": 170347,
+        "position": 46
       },
       "atr": {
         "atr": 11257,
-        "pct": 5.98
+        "pct": 6.02
       },
       "atrStopLoss": 164386,
       "cmf": {
-        "value": -0.144,
+        "value": -0.164,
         "comment": "분산 우세 (조용한 이탈)"
       },
       "cmfBars": [
@@ -783,26 +783,26 @@
         -0.55,
         1.0,
         -0.2,
-        0.08
+        -0.26
       ],
-      "suggestedPrice": 0,
-      "suggestedLabel": "해당없음",
-      "targetPrice": 0,
-      "targetPrice2": 0,
-      "stopLoss": 0,
-      "rsi": 46.0,
+      "suggestedPrice": 186900,
+      "suggestedLabel": "매수 추천가",
+      "targetPrice": 201852,
+      "targetPrice2": 185600,
+      "stopLoss": 181000,
+      "rsi": 45.2,
       "rsiComment": "중립",
-      "macd": -3.811,
-      "macdSignal": -4.873,
-      "macdHist": 1.062,
+      "macd": -3.893,
+      "macdSignal": -4.918,
+      "macdHist": 1.025,
       "macdComment": "골든크로스 — 상승 모멘텀",
-      "stoch": 46.3,
+      "stoch": 43.1,
       "stochComment": "중립",
       "stochRsi": {
-        "k": 61.6,
-        "d": 60.4,
+        "k": 60.1,
+        "d": 59.9,
         "signal": "중립",
-        "comment": "K 62 / D 60"
+        "comment": "K 60 / D 60"
       },
       "divergence": {
         "bullish": true,
@@ -821,9 +821,9 @@
         "comment": "구름대 아래 — 하락 우위"
       },
       "cci": {
-        "value": -8.9,
+        "value": -12.5,
         "signal": "중립",
-        "comment": "중립(-9)"
+        "comment": "중립(-12)"
       },
       "psar": {
         "psar": 180300,
@@ -833,18 +833,15 @@
         "nearFlip": false
       },
       "valueSurge": {
-        "ratio": 0.79,
-        "surge": false,
-        "comment": "거래대금 평이 (0.8배)"
+        "ratio": 2.07,
+        "surge": true,
+        "comment": "거래대금 증가 (2.1배)"
       },
       "cautiousEntry": {
-        "entry": true,
-        "signals": [
-          "강세 다이버전스",
-          "파라볼릭 SAR 상승"
-        ],
-        "reason": "중립이지만 선행 매수 신호 2개 확인 — 1/3 물량 선취 검토 (손절가 필수)",
-        "stopLoss": 180300
+        "entry": false,
+        "signals": [],
+        "reason": "",
+        "stopLoss": 0
       },
       "overheat": {
         "level": "none",
@@ -852,9 +849,9 @@
         "color": "",
         "title": ""
       },
-      "wr": -53.7,
+      "wr": -56.9,
       "wrComment": "중립",
-      "mfi": 50.3,
+      "mfi": 54.5,
       "mfiComment": "중립",
       "adx": {
         "adx": 22.3,
@@ -863,11 +860,11 @@
         "strength": "약한 추세"
       },
       "obv": {
-        "obv": -48296956,
-        "slope": -3.8,
-        "trend": "하락"
+        "obv": -26025863,
+        "slope": 44.1,
+        "trend": "상승"
       },
-      "vwap": 189184,
+      "vwap": 188774,
       "pivot": {
         "p": 182600,
         "r1": 184000,
@@ -875,9 +872,9 @@
         "s1": 181000,
         "s2": 179600
       },
-      "sma5": 186380,
-      "sma20": 188455,
-      "sma60": 220860,
+      "sma5": 186120,
+      "sma20": 188390,
+      "sma60": 220838,
       "patterns": [],
       "contra": {
         "signals": [],
@@ -885,13 +882,13 @@
         "strength": 0
       },
       "fg": {
-        "score": 46,
+        "score": 54,
         "label": "중립",
         "color": "#9ab"
       },
       "ft": "외국인 4일 연속 순매도",
       "fc": "외국인 -687,747주 · 기관 -1,732,537주 (12/09 기준)",
-      "volRatio": 0.81,
+      "volRatio": 2.0,
       "investor": {
         "foreign": -687747,
         "institution": -1732537,
@@ -989,17 +986,17 @@
       "creditRatio": 0,
       "weekly": {
         "opinion": "중립",
-        "rsi": 41.2,
-        "macd": -8.237,
-        "macdSignal": -3.466,
-        "comment": "주봉 RSI 41.2 · MACD 데드크로스"
+        "rsi": 40.9,
+        "macd": -8.35,
+        "macdSignal": -3.502,
+        "comment": "주봉 RSI 40.9 · MACD 데드크로스"
       },
       "monthly": {
         "opinion": "중립",
-        "rsi": 55.7,
+        "rsi": 55.5,
         "macd": null,
         "macdSignal": null,
-        "comment": "주봉 RSI 55.7 · MACD -",
+        "comment": "주봉 RSI 55.5 · MACD -",
         "timeframe": "월봉"
       },
       "relativeStrength": {
@@ -1016,9 +1013,9 @@
         "comment": "52주 중간 위치 (31%)"
       },
       "volSurge": {
-        "surge": false,
-        "ratio": 0.81,
-        "comment": "거래량 평이 (0.81x)"
+        "surge": true,
+        "ratio": 2.0,
+        "comment": "거래량 급증 (2.0x)"
       },
       "news": [],
       "dart": [
@@ -1059,21 +1056,21 @@
         }
       ],
       "basis": [
-        "RSI 46.0 · Williams%R -53.7 · MFI 50.3 — 지표 중립권",
-        "외국인 -687,747주 · 기관 -1,732,537주 · OBV 하락",
+        "RSI 45.2 · Williams%R -56.9 · MFI 54.5 — 지표 중립권",
+        "외국인 -687,747주 · 기관 -1,732,537주 · OBV 상승",
         "주봉 중립 · 31%"
       ],
       "risk": [],
       "notes": [
-        "주봉·일봉 동시 매수 신호 확인 후 진입",
-        "외국인 순매수 전환 시 진입 검토",
-        "공매도 감소 + 거래량 증가 조합 주시"
+        "피봇 S1 지지 확인 후 분할 매수",
+        "OBV 수급 지속 확인",
+        "주봉 신호 일치 시 비중 확대"
       ],
       "noChart": false,
       "nxt": {
-        "nxtPrice": 187500,
+        "nxtPrice": 187400,
         "closePrice": 186900,
-        "nxtChgPct": 0.32,
+        "nxtChgPct": 0.27,
         "status": "OPEN",
         "session": "AFTER_MARKET"
       },
@@ -1089,7 +1086,7 @@
       "high52w": 438000,
       "low52w": 86600,
       "opinion": "매수",
-      "score": 10,
+      "score": 14,
       "source": "네이버 금융",
       "intradayFlow": null,
       "micro": null,
@@ -1122,7 +1119,7 @@
         "type": "confirm",
         "label": "확인 매수",
         "size": "계획 물량",
-        "desc": "합산 +10점 ≥ 문턱 5 (시장 우호 → 완화)"
+        "desc": "합산 +14점 ≥ 문턱 5 (시장 우호 → 완화)"
       },
       "buyThreshold": {
         "buy": 5,
@@ -1134,16 +1131,16 @@
             "v": 4
           },
           {
+            "k": "레짐 가중(상승추세)",
+            "v": 2.5
+          },
+          {
             "k": "52주 위치",
             "v": 2
           },
           {
-            "k": "레짐 가중(상승추세)",
-            "v": 1.5
-          },
-          {
-            "k": "MACD",
-            "v": 1
+            "k": "캔들 패턴",
+            "v": 2
           }
         ]
       },
@@ -1153,16 +1150,16 @@
           "v": 4
         },
         {
+          "k": "레짐 가중(상승추세)",
+          "v": 2.5
+        },
+        {
           "k": "52주 위치",
           "v": 2
         },
         {
-          "k": "레짐 가중(상승추세)",
-          "v": 1.5
-        },
-        {
-          "k": "MACD",
-          "v": 1
+          "k": "캔들 패턴",
+          "v": 2
         }
       ],
       "macro": {
@@ -1175,9 +1172,11 @@
         "buy": [
           "상승 다이버전스",
           "MACD 상승(골든)",
-          "52주 저점권(19%)"
+          "OBV 상승(매집)"
         ],
-        "sell": []
+        "sell": [
+          "MFI 63 높음"
+        ]
       },
       "contrarian": "",
       "profitTaking": "",
@@ -1202,18 +1201,18 @@
       "eps": 7324,
       "bps": 137740,
       "boll": {
-        "upper": 164276,
-        "mid": 143235,
-        "lower": 122194,
-        "position": 76
+        "upper": 164402,
+        "mid": 143275,
+        "lower": 122148,
+        "position": 78
       },
       "atr": {
         "atr": 10336,
-        "pct": 6.7
+        "pct": 6.67
       },
       "atrStopLoss": 134328,
       "cmf": {
-        "value": -0.042,
+        "value": -0.048,
         "comment": "중립"
       },
       "cmfBars": [
@@ -1236,24 +1235,24 @@
         -0.76,
         0.82,
         -0.62,
-        -0.63
+        -0.38
       ],
       "suggestedPrice": 155000,
       "suggestedLabel": "매수 추천가",
       "targetPrice": 167400,
       "targetPrice2": 155267,
       "stopLoss": 146933,
-      "rsi": 53.5,
+      "rsi": 54.0,
       "rsiComment": "중립",
-      "macd": -0.206,
-      "macdSignal": -1.943,
-      "macdHist": 1.737,
+      "macd": -0.164,
+      "macdSignal": -1.925,
+      "macdHist": 1.761,
       "macdComment": "골든크로스 — 상승 모멘텀",
-      "stoch": 70.5,
+      "stoch": 72.2,
       "stochComment": "중립",
       "stochRsi": {
-        "k": 72.7,
-        "d": 71.9,
+        "k": 73.2,
+        "d": 72.1,
         "signal": "중립",
         "comment": "K 73 / D 72"
       },
@@ -1274,9 +1273,9 @@
         "comment": "구름대 내부 — 방향성 미정"
       },
       "cci": {
-        "value": 85.6,
+        "value": 87.3,
         "signal": "중립",
-        "comment": "중립(86)"
+        "comment": "중립(87)"
       },
       "psar": {
         "psar": 142048,
@@ -1286,9 +1285,9 @@
         "nearFlip": false
       },
       "valueSurge": {
-        "ratio": 1.66,
-        "surge": false,
-        "comment": "거래대금 소폭 증가 (1.7배)"
+        "ratio": 3.29,
+        "surge": true,
+        "comment": "거래대금 급증 (3.3배) — 강한 세력 진입"
       },
       "cautiousEntry": {
         "entry": false,
@@ -1302,9 +1301,9 @@
         "color": "",
         "title": ""
       },
-      "wr": -29.5,
+      "wr": -27.8,
       "wrComment": "중립",
-      "mfi": 59.1,
+      "mfi": 62.7,
       "mfiComment": "중립",
       "adx": {
         "adx": 54.7,
@@ -1313,11 +1312,11 @@
         "strength": "강한 추세"
       },
       "obv": {
-        "obv": -6372444,
-        "slope": 1.5,
+        "obv": -5320727,
+        "slope": 17.8,
         "trend": "상승"
       },
-      "vwap": 153728,
+      "vwap": 154224,
       "pivot": {
         "p": 150067,
         "r1": 152133,
@@ -1325,23 +1324,29 @@
         "s1": 146933,
         "s2": 144867
       },
-      "sma5": 151580,
-      "sma20": 143235,
-      "sma60": 165878,
-      "patterns": [],
+      "sma5": 151740,
+      "sma20": 143275,
+      "sma60": 165892,
+      "patterns": [
+        {
+          "name": "역망치",
+          "type": "상승반전",
+          "color": "#00e676"
+        }
+      ],
       "contra": {
         "signals": [],
         "action": "현 신호 유효",
         "strength": 0
       },
       "fg": {
-        "score": 62,
+        "score": 65,
         "label": "탐욕",
         "color": "#ffd166"
       },
       "ft": "외국인 3일 연속 순매도",
       "fc": "외국인 -3,801주 · 기관 -52,994주 (12/09 기준)",
-      "volRatio": 1.51,
+      "volRatio": 2.76,
       "investor": {
         "foreign": -3801,
         "institution": -52994,
@@ -1439,17 +1444,17 @@
       "creditRatio": 0,
       "weekly": {
         "opinion": "중립",
-        "rsi": 45.9,
-        "macd": -4.132,
-        "macdSignal": -0.464,
-        "comment": "주봉 RSI 45.9 · MACD 데드크로스"
+        "rsi": 46.2,
+        "macd": -4.07,
+        "macdSignal": -0.453,
+        "comment": "주봉 RSI 46.2 · MACD 데드크로스"
       },
       "monthly": {
         "opinion": "중립",
-        "rsi": 53.0,
+        "rsi": 53.1,
         "macd": null,
         "macdSignal": null,
-        "comment": "주봉 RSI 53.0 · MACD -",
+        "comment": "주봉 RSI 53.1 · MACD -",
         "timeframe": "월봉"
       },
       "relativeStrength": {
@@ -1466,9 +1471,9 @@
         "comment": "52주 중간 위치 (19%)"
       },
       "volSurge": {
-        "surge": false,
-        "ratio": 1.51,
-        "comment": "거래량 증가 (1.51x)"
+        "surge": true,
+        "ratio": 2.76,
+        "comment": "거래량 급증 (2.76x)"
       },
       "news": [],
       "dart": [
@@ -1509,7 +1514,7 @@
         }
       ],
       "basis": [
-        "RSI 53.5 · Williams%R -29.5 · MFI 59.1 — 지표 중립권",
+        "RSI 54.0 · Williams%R -27.8 · MFI 62.7 — 지표 중립권",
         "외국인 -3,801주 · 기관 -52,994주 · OBV 상승",
         "주봉 중립 · 19%"
       ],
@@ -1521,9 +1526,9 @@
       ],
       "noChart": false,
       "nxt": {
-        "nxtPrice": 154800,
+        "nxtPrice": 154600,
         "closePrice": 155000,
-        "nxtChgPct": -0.13,
+        "nxtChgPct": -0.26,
         "status": "OPEN",
         "session": "AFTER_MARKET"
       },
@@ -1539,7 +1544,7 @@
       "high52w": 2417000,
       "low52w": 249000,
       "opinion": "매수",
-      "score": 8,
+      "score": 7,
       "source": "네이버 금융",
       "intradayFlow": null,
       "micro": null,
@@ -1572,7 +1577,7 @@
         "type": "confirm",
         "label": "확인 매수",
         "size": "계획 물량",
-        "desc": "합산 +8점 ≥ 문턱 5 (시장 우호 → 완화)"
+        "desc": "합산 +7점 ≥ 문턱 5 (시장 우호 → 완화)"
       },
       "buyThreshold": {
         "buy": 5,
@@ -1585,7 +1590,7 @@
           },
           {
             "k": "레짐 가중(상승추세)",
-            "v": 2.5
+            "v": 3.0
           },
           {
             "k": "스토캐RSI",
@@ -1604,7 +1609,7 @@
         },
         {
           "k": "레짐 가중(상승추세)",
-          "v": 2.5
+          "v": 3.0
         },
         {
           "k": "스토캐RSI",
@@ -1630,7 +1635,8 @@
           "OBV 상승(매집)"
         ],
         "sell": [
-          "스토캐스틱RSI 과매수"
+          "스토캐스틱RSI 과매수",
+          "MFI 61 높음"
         ]
       },
       "contrarian": "",
@@ -1656,9 +1662,9 @@
       "eps": 16190,
       "bps": 135241,
       "boll": {
-        "upper": 1061352,
-        "mid": 879150,
-        "lower": 696948,
+        "upper": 1061507,
+        "mid": 879200,
+        "lower": 696893,
         "position": 76
       },
       "atr": {
@@ -1667,7 +1673,7 @@
       },
       "atrStopLoss": 809714,
       "cmf": {
-        "value": -0.045,
+        "value": -0.046,
         "comment": "중립"
       },
       "cmfBars": [
@@ -1690,7 +1696,7 @@
         -0.41,
         0.93,
         -0.23,
-        -0.2
+        -0.17
       ],
       "suggestedPrice": 975000,
       "suggestedLabel": "매수 추천가",
@@ -1699,11 +1705,11 @@
       "stopLoss": 926667,
       "rsi": 51.5,
       "rsiComment": "중립",
-      "macd": -2.078,
-      "macdSignal": -5.117,
-      "macdHist": 3.039,
+      "macd": -2.068,
+      "macdSignal": -5.11,
+      "macdHist": 3.042,
       "macdComment": "골든크로스 — 상승 모멘텀",
-      "stoch": 64.0,
+      "stoch": 64.3,
       "stochComment": "중립",
       "stochRsi": {
         "k": 70.7,
@@ -1728,9 +1734,9 @@
         "comment": "구름대 내부 — 방향성 미정"
       },
       "cci": {
-        "value": 80.3,
+        "value": 80.6,
         "signal": "중립",
-        "comment": "중립(80)"
+        "comment": "중립(81)"
       },
       "psar": {
         "psar": 903463,
@@ -1740,9 +1746,9 @@
         "nearFlip": false
       },
       "valueSurge": {
-        "ratio": 0.67,
+        "ratio": 1.01,
         "surge": false,
-        "comment": "거래대금 평이 (0.7배)"
+        "comment": "거래대금 평이 (1.0배)"
       },
       "cautiousEntry": {
         "entry": false,
@@ -1756,9 +1762,9 @@
         "color": "",
         "title": ""
       },
-      "wr": -36.0,
+      "wr": -35.7,
       "wrComment": "중립",
-      "mfi": 59.7,
+      "mfi": 60.7,
       "mfiComment": "중립",
       "adx": {
         "adx": 31.5,
@@ -1767,11 +1773,11 @@
         "strength": "강한 추세"
       },
       "obv": {
-        "obv": -1696350,
-        "slope": 6.0,
+        "obv": -1408872,
+        "slope": 21.9,
         "trend": "상승"
       },
-      "vwap": 980872,
+      "vwap": 980747,
       "pivot": {
         "p": 950333,
         "r1": 970667,
@@ -1779,9 +1785,9 @@
         "s1": 926667,
         "s2": 906333
       },
-      "sma5": 962600,
-      "sma20": 879150,
-      "sma60": 1141250,
+      "sma5": 962800,
+      "sma20": 879200,
+      "sma60": 1141267,
       "patterns": [],
       "contra": {
         "signals": [],
@@ -1789,13 +1795,13 @@
         "strength": 0
       },
       "fg": {
-        "score": 58,
+        "score": 59,
         "label": "중립",
         "color": "#9ab"
       },
       "ft": "외국인 순매수",
       "fc": "외국인 +20,907주 · 기관 -42,092주 (12/09 기준)",
-      "volRatio": 0.62,
+      "volRatio": 0.92,
       "investor": {
         "foreign": 20907,
         "institution": -42092,
@@ -1894,16 +1900,16 @@
       "weekly": {
         "opinion": "중립",
         "rsi": 45.2,
-        "macd": -6.371,
-        "macdSignal": 0.59,
+        "macd": -6.356,
+        "macdSignal": 0.591,
         "comment": "주봉 RSI 45.2 · MACD 데드크로스"
       },
       "monthly": {
         "opinion": "중립",
-        "rsi": 54.7,
+        "rsi": 54.8,
         "macd": null,
         "macdSignal": null,
-        "comment": "주봉 RSI 54.7 · MACD -",
+        "comment": "주봉 RSI 54.8 · MACD -",
         "timeframe": "월봉"
       },
       "relativeStrength": {
@@ -1921,13 +1927,13 @@
       },
       "volSurge": {
         "surge": false,
-        "ratio": 0.62,
-        "comment": "거래량 평이 (0.62x)"
+        "ratio": 0.92,
+        "comment": "거래량 평이 (0.92x)"
       },
       "news": [],
       "dart": [],
       "basis": [
-        "RSI 51.5 · Williams%R -36.0 · MFI 59.7 — 지표 중립권",
+        "RSI 51.5 · Williams%R -35.7 · MFI 60.7 — 지표 중립권",
         "외국인 +20,907주 · 기관 -42,092주 · OBV 상승",
         "주봉 중립 · 33%"
       ],
@@ -1939,9 +1945,9 @@
       ],
       "noChart": false,
       "nxt": {
-        "nxtPrice": 972000,
+        "nxtPrice": 973000,
         "closePrice": 975000,
-        "nxtChgPct": -0.31,
+        "nxtChgPct": -0.21,
         "status": "OPEN",
         "session": "AFTER_MARKET"
       },
@@ -2047,7 +2053,7 @@
         ],
         "sell": [
           "스토캐스틱RSI 과매수",
-          "MFI 65 높음"
+          "MFI 67 높음"
         ]
       },
       "contrarian": "",
@@ -2084,7 +2090,7 @@
       },
       "atrStopLoss": 248786,
       "cmf": {
-        "value": 0.031,
+        "value": 0.024,
         "comment": "중립"
       },
       "cmfBars": [
@@ -2152,9 +2158,9 @@
         "nearFlip": false
       },
       "valueSurge": {
-        "ratio": 0.63,
+        "ratio": 1.53,
         "surge": false,
-        "comment": "거래대금 평이 (0.6배)"
+        "comment": "거래대금 소폭 증가 (1.5배)"
       },
       "cautiousEntry": {
         "entry": false,
@@ -2170,7 +2176,7 @@
       },
       "wr": -32.4,
       "wrComment": "중립",
-      "mfi": 64.8,
+      "mfi": 66.9,
       "mfiComment": "중립",
       "adx": {
         "adx": 33.0,
@@ -2179,11 +2185,11 @@
         "strength": "강한 추세"
       },
       "obv": {
-        "obv": -5638510,
-        "slope": 13.9,
+        "obv": -5230271,
+        "slope": 20.1,
         "trend": "상승"
       },
-      "vwap": 274299,
+      "vwap": 274909,
       "pivot": {
         "p": 274333,
         "r1": 283167,
@@ -2207,7 +2213,7 @@
       },
       "ft": "외국인 3일 연속 순매수",
       "fc": "외국인 +30,228주 · 기관 -22,842주 (12/09 기준)",
-      "volRatio": 0.64,
+      "volRatio": 1.47,
       "investor": {
         "foreign": 30228,
         "institution": -22842,
@@ -2333,8 +2339,8 @@
       },
       "volSurge": {
         "surge": false,
-        "ratio": 0.64,
-        "comment": "거래량 평이 (0.64x)"
+        "ratio": 1.47,
+        "comment": "거래량 증가 (1.47x)"
       },
       "news": [],
       "dart": [
@@ -2375,7 +2381,7 @@
         }
       ],
       "basis": [
-        "RSI 50.3 · Williams%R -32.4 · MFI 64.8 — 지표 중립권",
+        "RSI 50.3 · Williams%R -32.4 · MFI 66.9 — 지표 중립권",
         "외국인 +30,228주 · 기관 -22,842주 · OBV 상승",
         "주봉 중립 · 52주 신저가 근접"
       ],
@@ -2387,9 +2393,9 @@
       ],
       "noChart": false,
       "nxt": {
-        "nxtPrice": 278000,
+        "nxtPrice": 277000,
         "closePrice": 278000,
-        "nxtChgPct": 0.0,
+        "nxtChgPct": -0.36,
         "status": "OPEN",
         "session": "AFTER_MARKET"
       },
@@ -2517,18 +2523,18 @@
       "eps": 17248,
       "bps": 174382,
       "boll": {
-        "upper": 160856,
-        "mid": 151395,
-        "lower": 141934,
-        "position": 62
+        "upper": 160818,
+        "mid": 151375,
+        "lower": 141932,
+        "position": 60
       },
       "atr": {
         "atr": 5386,
-        "pct": 3.51
+        "pct": 3.52
       },
       "atrStopLoss": 142428,
       "cmf": {
-        "value": -0.095,
+        "value": -0.113,
         "comment": "분산 우세 (조용한 이탈)"
       },
       "cmfBars": [
@@ -2551,26 +2557,26 @@
         0.05,
         0.33,
         0.11,
-        0.0
+        -0.29
       ],
       "suggestedPrice": 0,
       "suggestedLabel": "해당없음",
       "targetPrice": 0,
       "targetPrice2": 0,
       "stopLoss": 0,
-      "rsi": 51.5,
+      "rsi": 50.9,
       "rsiComment": "중립",
-      "macd": -0.746,
-      "macdSignal": -1.469,
-      "macdHist": 0.723,
+      "macd": -0.768,
+      "macdSignal": -1.477,
+      "macdHist": 0.709,
       "macdComment": "골든크로스 — 상승 모멘텀",
-      "stoch": 74.3,
+      "stoch": 71.7,
       "stochComment": "중립",
       "stochRsi": {
-        "k": 95.7,
-        "d": 93.5,
+        "k": 94.6,
+        "d": 93.2,
         "signal": "매도",
-        "comment": "과매수 구간(96) — 조정 주의"
+        "comment": "과매수 구간(95) — 조정 주의"
       },
       "divergence": null,
       "ichimoku": {
@@ -2584,9 +2590,9 @@
         "comment": "구름대 내부 — 방향성 미정"
       },
       "cci": {
-        "value": 36.9,
+        "value": 34.7,
         "signal": "중립",
-        "comment": "중립(37)"
+        "comment": "중립(35)"
       },
       "psar": {
         "psar": 142902,
@@ -2596,9 +2602,9 @@
         "nearFlip": false
       },
       "valueSurge": {
-        "ratio": 0.65,
+        "ratio": 1.67,
         "surge": false,
-        "comment": "거래대금 평이 (0.6배)"
+        "comment": "거래대금 소폭 증가 (1.7배)"
       },
       "cautiousEntry": {
         "entry": false,
@@ -2612,9 +2618,9 @@
         "color": "",
         "title": ""
       },
-      "wr": -25.7,
+      "wr": -28.3,
       "wrComment": "중립",
-      "mfi": 48.1,
+      "mfi": 44.9,
       "mfiComment": "중립",
       "adx": {
         "adx": 9.5,
@@ -2623,11 +2629,11 @@
         "strength": "추세 없음(횡보)"
       },
       "obv": {
-        "obv": -12596271,
-        "slope": -3.5,
+        "obv": -13480974,
+        "slope": -10.7,
         "trend": "하락"
       },
-      "vwap": 152010,
+      "vwap": 152287,
       "pivot": {
         "p": 153967,
         "r1": 155933,
@@ -2635,29 +2641,23 @@
         "s1": 152133,
         "s2": 150167
       },
-      "sma5": 152200,
-      "sma20": 151395,
-      "sma60": 158687,
-      "patterns": [
-        {
-          "name": "도지",
-          "type": "반전경고",
-          "color": "#ffd166"
-        }
-      ],
+      "sma5": 152120,
+      "sma20": 151375,
+      "sma60": 158680,
+      "patterns": [],
       "contra": {
         "signals": [],
         "action": "현 신호 유효",
         "strength": 0
       },
       "fg": {
-        "score": 50,
+        "score": 52,
         "label": "중립",
         "color": "#9ab"
       },
       "ft": "외국인 2일 연속 순매수",
       "fc": "외국인 +39,100주 · 기관 -66,989주 (12/09 기준)",
-      "volRatio": 0.66,
+      "volRatio": 1.62,
       "investor": {
         "foreign": 39100,
         "institution": -66989,
@@ -2755,17 +2755,17 @@
       "creditRatio": 0,
       "weekly": {
         "opinion": "중립",
-        "rsi": 46.9,
-        "macd": -1.696,
-        "macdSignal": -0.418,
-        "comment": "주봉 RSI 46.9 · MACD 데드크로스"
+        "rsi": 46.6,
+        "macd": -1.721,
+        "macdSignal": -0.423,
+        "comment": "주봉 RSI 46.6 · MACD 데드크로스"
       },
       "monthly": {
         "opinion": "중립",
-        "rsi": 61.7,
+        "rsi": 61.5,
         "macd": null,
         "macdSignal": null,
-        "comment": "주봉 RSI 61.7 · MACD -",
+        "comment": "주봉 RSI 61.5 · MACD -",
         "timeframe": "월봉"
       },
       "relativeStrength": {
@@ -2783,8 +2783,8 @@
       },
       "volSurge": {
         "surge": false,
-        "ratio": 0.66,
-        "comment": "거래량 평이 (0.66x)"
+        "ratio": 1.62,
+        "comment": "거래량 증가 (1.62x)"
       },
       "news": [],
       "dart": [
@@ -2825,7 +2825,7 @@
         }
       ],
       "basis": [
-        "RSI 51.5 · Williams%R -25.7 · MFI 48.1 — 지표 중립권",
+        "RSI 50.9 · Williams%R -28.3 · MFI 44.9 — 지표 중립권",
         "외국인 +39,100주 · 기관 -66,989주 · OBV 하락",
         "주봉 중립 · 44%"
       ],
@@ -2945,7 +2945,7 @@
         ],
         "sell": [
           "스토캐스틱RSI 과매수",
-          "MFI 66 높음"
+          "MFI 67 높음"
         ]
       },
       "contrarian": "",
@@ -2971,18 +2971,18 @@
       "eps": 6140,
       "bps": 72475,
       "boll": {
-        "upper": 85395,
-        "mid": 72315,
-        "lower": 59235,
-        "position": 56
+        "upper": 85367,
+        "mid": 72295,
+        "lower": 59223,
+        "position": 54
       },
       "atr": {
         "atr": 3293,
-        "pct": 4.46
+        "pct": 4.49
       },
       "atrStopLoss": 66814,
       "cmf": {
-        "value": -0.043,
+        "value": -0.047,
         "comment": "중립"
       },
       "cmfBars": [
@@ -3005,20 +3005,20 @@
         -0.38,
         0.84,
         0.83,
-        0.65
+        0.18
       ],
       "suggestedPrice": 73400,
       "suggestedLabel": "매수 추천가",
       "targetPrice": 79272,
       "targetPrice2": 72567,
       "stopLoss": 70933,
-      "rsi": 51.2,
+      "rsi": 50.3,
       "rsiComment": "중립",
-      "macd": -2.42,
-      "macdSignal": -3.539,
-      "macdHist": 1.119,
+      "macd": -2.476,
+      "macdSignal": -3.567,
+      "macdHist": 1.091,
       "macdComment": "골든크로스 — 상승 모멘텀",
-      "stoch": 76.9,
+      "stoch": 73.9,
       "stochComment": "중립",
       "stochRsi": {
         "k": 97.0,
@@ -3043,9 +3043,9 @@
         "comment": "구름대 내부 — 방향성 미정"
       },
       "cci": {
-        "value": 13.5,
+        "value": 11.9,
         "signal": "중립",
-        "comment": "중립(13)"
+        "comment": "중립(12)"
       },
       "psar": {
         "psar": 64540,
@@ -3055,9 +3055,9 @@
         "nearFlip": false
       },
       "valueSurge": {
-        "ratio": 0.53,
+        "ratio": 1.22,
         "surge": false,
-        "comment": "거래대금 평이 (0.5배)"
+        "comment": "거래대금 평이 (1.2배)"
       },
       "cautiousEntry": {
         "entry": false,
@@ -3071,9 +3071,9 @@
         "color": "",
         "title": ""
       },
-      "wr": -23.1,
+      "wr": -26.1,
       "wrComment": "중립",
-      "mfi": 65.5,
+      "mfi": 67.2,
       "mfiComment": "중립",
       "adx": {
         "adx": 20.1,
@@ -3082,11 +3082,11 @@
         "strength": "약한 추세"
       },
       "obv": {
-        "obv": -1004367,
-        "slope": 69.7,
+        "obv": -150502,
+        "slope": 95.5,
         "trend": "상승"
       },
-      "vwap": 72301,
+      "vwap": 72412,
       "pivot": {
         "p": 71367,
         "r1": 72133,
@@ -3094,23 +3094,29 @@
         "s1": 70933,
         "s2": 70167
       },
-      "sma5": 72040,
-      "sma20": 72315,
-      "sma60": 78490,
-      "patterns": [],
+      "sma5": 71960,
+      "sma20": 72295,
+      "sma60": 78483,
+      "patterns": [
+        {
+          "name": "도지",
+          "type": "반전경고",
+          "color": "#ffd166"
+        }
+      ],
       "contra": {
         "signals": [],
         "action": "현 신호 유효",
         "strength": 0
       },
       "fg": {
-        "score": 54,
+        "score": 57,
         "label": "중립",
         "color": "#9ab"
       },
       "ft": "외국인 2일 연속 순매수",
       "fc": "외국인 +68,868주 · 기관 -73,966주 (12/09 기준)",
-      "volRatio": 0.53,
+      "volRatio": 1.17,
       "investor": {
         "foreign": 68868,
         "institution": -73966,
@@ -3208,17 +3214,17 @@
       "creditRatio": 0,
       "weekly": {
         "opinion": "중립",
-        "rsi": 44.4,
-        "macd": -5.471,
-        "macdSignal": -2.938,
-        "comment": "주봉 RSI 44.4 · MACD 데드크로스"
+        "rsi": 44.0,
+        "macd": -5.545,
+        "macdSignal": -2.963,
+        "comment": "주봉 RSI 44.0 · MACD 데드크로스"
       },
       "monthly": {
         "opinion": "중립",
-        "rsi": 52.6,
+        "rsi": 52.4,
         "macd": null,
         "macdSignal": null,
-        "comment": "주봉 RSI 52.6 · MACD -",
+        "comment": "주봉 RSI 52.4 · MACD -",
         "timeframe": "월봉"
       },
       "relativeStrength": {
@@ -3236,8 +3242,8 @@
       },
       "volSurge": {
         "surge": false,
-        "ratio": 0.53,
-        "comment": "거래량 평이 (0.53x)"
+        "ratio": 1.17,
+        "comment": "거래량 평이 (1.17x)"
       },
       "news": [],
       "dart": [
@@ -3278,7 +3284,7 @@
         }
       ],
       "basis": [
-        "RSI 51.2 · Williams%R -23.1 · MFI 65.5 — 지표 중립권",
+        "RSI 50.3 · Williams%R -26.1 · MFI 67.2 — 지표 중립권",
         "외국인 +68,868주 · 기관 -73,966주 · OBV 상승",
         "주봉 중립 · 24%"
       ],
@@ -3290,9 +3296,9 @@
       ],
       "noChart": false,
       "nxt": {
-        "nxtPrice": 73500,
+        "nxtPrice": 73400,
         "closePrice": 73400,
-        "nxtChgPct": 0.14,
+        "nxtChgPct": 0.0,
         "status": "OPEN",
         "session": "AFTER_MARKET"
       },
@@ -3399,7 +3405,7 @@
         ],
         "sell": [
           "일목 매도",
-          "MFI 66 높음"
+          "MFI 68 높음"
         ]
       },
       "contrarian": "",
@@ -3425,10 +3431,10 @@
       "eps": 10869,
       "bps": 183891,
       "boll": {
-        "upper": 175114,
-        "mid": 164180,
-        "lower": 153246,
-        "position": 52
+        "upper": 175108,
+        "mid": 164175,
+        "lower": 153242,
+        "position": 51
       },
       "atr": {
         "atr": 6529,
@@ -3436,7 +3442,7 @@
       },
       "atrStopLoss": 151442,
       "cmf": {
-        "value": -0.186,
+        "value": -0.21,
         "comment": "분산 우세 (조용한 이탈)"
       },
       "cmfBars": [
@@ -3459,24 +3465,24 @@
         -0.5,
         0.86,
         0.26,
-        -0.77
+        -0.83
       ],
       "suggestedPrice": 164500,
       "suggestedLabel": "매수 추천가",
       "targetPrice": 177660,
       "targetPrice2": 167633,
       "stopLoss": 161367,
-      "rsi": 45.3,
+      "rsi": 45.2,
       "rsiComment": "중립",
-      "macd": -2.306,
-      "macdSignal": -2.828,
-      "macdHist": 0.522,
+      "macd": -2.312,
+      "macdSignal": -2.83,
+      "macdHist": 0.518,
       "macdComment": "골든크로스 — 상승 모멘텀",
-      "stoch": 69.9,
+      "stoch": 69.5,
       "stochComment": "중립",
       "stochRsi": {
-        "k": 79.1,
-        "d": 73.7,
+        "k": 78.9,
+        "d": 73.6,
         "signal": "중립",
         "comment": "K 79 / D 74"
       },
@@ -3492,9 +3498,9 @@
         "comment": "구름대 아래 + 전환선<기준선 — 강한 하락 추세"
       },
       "cci": {
-        "value": 13.7,
+        "value": 13.2,
         "signal": "중립",
-        "comment": "중립(14)"
+        "comment": "중립(13)"
       },
       "psar": {
         "psar": 157433,
@@ -3504,9 +3510,9 @@
         "nearFlip": false
       },
       "valueSurge": {
-        "ratio": 0.66,
+        "ratio": 1.3,
         "surge": false,
-        "comment": "거래대금 평이 (0.7배)"
+        "comment": "거래대금 평이 (1.3배)"
       },
       "cautiousEntry": {
         "entry": false,
@@ -3520,9 +3526,9 @@
         "color": "",
         "title": ""
       },
-      "wr": -30.1,
+      "wr": -30.5,
       "wrComment": "중립",
-      "mfi": 65.9,
+      "mfi": 67.7,
       "mfiComment": "중립",
       "adx": {
         "adx": 12.5,
@@ -3531,11 +3537,11 @@
         "strength": "추세 없음(횡보)"
       },
       "obv": {
-        "obv": 415628,
-        "slope": 217.6,
+        "obv": 911773,
+        "slope": 357.9,
         "trend": "상승"
       },
-      "vwap": 164023,
+      "vwap": 164249,
       "pivot": {
         "p": 163333,
         "r1": 165667,
@@ -3543,9 +3549,9 @@
         "s1": 161367,
         "s2": 159033
       },
-      "sma5": 162940,
-      "sma20": 164180,
-      "sma60": 178683,
+      "sma5": 162920,
+      "sma20": 164175,
+      "sma60": 178682,
       "patterns": [],
       "contra": {
         "signals": [],
@@ -3559,7 +3565,7 @@
       },
       "ft": "외국인 6일 연속 순매수",
       "fc": "외국인 +24,844주 · 기관 +8,944주 (12/09 기준)",
-      "volRatio": 0.71,
+      "volRatio": 1.37,
       "investor": {
         "foreign": 24844,
         "institution": 8944,
@@ -3658,8 +3664,8 @@
       "weekly": {
         "opinion": "중립",
         "rsi": 36.4,
-        "macd": -8.844,
-        "macdSignal": -7.957,
+        "macd": -8.854,
+        "macdSignal": -7.962,
         "comment": "주봉 RSI 36.4 · MACD 데드크로스"
       },
       "monthly": {
@@ -3685,8 +3691,8 @@
       },
       "volSurge": {
         "surge": false,
-        "ratio": 0.71,
-        "comment": "거래량 평이 (0.71x)"
+        "ratio": 1.37,
+        "comment": "거래량 증가 (1.37x)"
       },
       "news": [],
       "dart": [
@@ -3727,7 +3733,7 @@
         }
       ],
       "basis": [
-        "RSI 45.3 · Williams%R -30.1 · MFI 65.9 — 지표 중립권",
+        "RSI 45.2 · Williams%R -30.5 · MFI 67.7 — 지표 중립권",
         "외국인 +24,844주 · 기관 +8,944주 · OBV 상승",
         "주봉 중립 · 12%"
       ],
@@ -3739,9 +3745,9 @@
       ],
       "noChart": false,
       "nxt": {
-        "nxtPrice": 164900,
+        "nxtPrice": 164800,
         "closePrice": 164500,
-        "nxtChgPct": 0.24,
+        "nxtChgPct": 0.18,
         "status": "OPEN",
         "session": "AFTER_MARKET"
       },
@@ -3757,7 +3763,7 @@
       "high52w": 79800,
       "low52w": 35850,
       "opinion": "중립",
-      "score": 0,
+      "score": 1,
       "source": "네이버 금융",
       "intradayFlow": null,
       "micro": null,
@@ -3785,7 +3791,7 @@
         47300,
         47350
       ],
-      "nuance": "완전 중립 (관망)",
+      "nuance": "관찰 — 신호 부족",
       "buyTrack": {
         "type": "none"
       },
@@ -3807,7 +3813,7 @@
             "v": -2
           },
           {
-            "k": "ADX",
+            "k": "OBV",
             "v": 1
           }
         ]
@@ -3826,7 +3832,7 @@
           "v": -2
         },
         {
-          "k": "ADX",
+          "k": "OBV",
           "v": 1
         }
       ],
@@ -3839,6 +3845,7 @@
       "sigReasons": {
         "buy": [
           "스토캐스틱RSI 과매도 반등",
+          "OBV 상승(매집)",
           "52주 하단(26%)"
         ],
         "sell": [
@@ -3880,7 +3887,7 @@
       },
       "atrStopLoss": 42328,
       "cmf": {
-        "value": 0.009,
+        "value": 0.0,
         "comment": "중립"
       },
       "cmfBars": [
@@ -3953,9 +3960,9 @@
         "nearFlip": false
       },
       "valueSurge": {
-        "ratio": 0.23,
+        "ratio": 0.52,
         "surge": false,
-        "comment": "거래대금 감소 (0.2배)"
+        "comment": "거래대금 평이 (0.5배)"
       },
       "cautiousEntry": {
         "entry": false,
@@ -3971,7 +3978,7 @@
       },
       "wr": -61.9,
       "wrComment": "중립",
-      "mfi": 45.3,
+      "mfi": 47.3,
       "mfiComment": "중립",
       "adx": {
         "adx": 4.8,
@@ -3980,11 +3987,11 @@
         "strength": "추세 없음(횡보)"
       },
       "obv": {
-        "obv": 6494377,
-        "slope": 1.5,
+        "obv": 6732743,
+        "slope": 5.3,
         "trend": "상승"
       },
-      "vwap": 47666,
+      "vwap": 47650,
       "pivot": {
         "p": 47217,
         "r1": 47733,
@@ -4008,13 +4015,13 @@
         "strength": 0
       },
       "fg": {
-        "score": 44,
+        "score": 49,
         "label": "중립",
         "color": "#9ab"
       },
       "ft": "외국인 순매도",
       "fc": "외국인 -42,036주 · 기관 +41,654주 (12/09 기준)",
-      "volRatio": 0.27,
+      "volRatio": 0.6,
       "investor": {
         "foreign": -42036,
         "institution": 41654,
@@ -4140,8 +4147,8 @@
       },
       "volSurge": {
         "surge": false,
-        "ratio": 0.27,
-        "comment": "거래량 평이 (0.27x)"
+        "ratio": 0.6,
+        "comment": "거래량 평이 (0.6x)"
       },
       "news": [],
       "dart": [
@@ -4182,7 +4189,7 @@
         }
       ],
       "basis": [
-        "RSI 54.5 · Williams%R -61.9 · MFI 45.3 — 지표 중립권",
+        "RSI 54.5 · Williams%R -61.9 · MFI 47.3 — 지표 중립권",
         "외국인 -42,036주 · 기관 +41,654주 · OBV 상승",
         "주봉 중립 · 26%"
       ],
@@ -4194,9 +4201,9 @@
       ],
       "noChart": false,
       "nxt": {
-        "nxtPrice": 47300,
+        "nxtPrice": 47400,
         "closePrice": 47350,
-        "nxtChgPct": -0.11,
+        "nxtChgPct": 0.11,
         "status": "OPEN",
         "session": "AFTER_MARKET"
       },
