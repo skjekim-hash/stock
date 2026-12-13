@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-14 02:15:21 KST",
-  "updatedTime": "02:15",
+  "updatedAt": "2026-12-14 02:20:27 KST",
+  "updatedTime": "02:20",
   "kospi": {
     "price": 5064.32,
     "change": -286.77,
@@ -174,9 +174,9 @@
       "change": -74000,
       "changePct": -5.84,
       "high52w": 2987000,
-      "low52w": 525000,
+      "low52w": 1022000,
       "opinion": "중립",
-      "score": 1,
+      "score": 2,
       "source": "네이버 금융",
       "intradayFlow": null,
       "micro": null,
@@ -214,6 +214,10 @@
         "label": "시장 우호 → 완화",
         "drivers": [
           {
+            "k": "52주 위치",
+            "v": 2
+          },
+          {
             "k": "매크로",
             "v": 2.0
           },
@@ -224,14 +228,14 @@
           {
             "k": "MFI",
             "v": -1
-          },
-          {
-            "k": "OBV",
-            "v": 1
           }
         ]
       },
       "scoreDrivers": [
+        {
+          "k": "52주 위치",
+          "v": 2
+        },
         {
           "k": "매크로",
           "v": 2.0
@@ -243,10 +247,6 @@
         {
           "k": "MFI",
           "v": -1
-        },
-        {
-          "k": "OBV",
-          "v": 1
         }
       ],
       "macro": {
@@ -263,7 +263,7 @@
         "buy": [
           "MACD 상승(골든)",
           "OBV 상승(매집)",
-          "매크로 +2.0"
+          "52주 저점권(9%)"
         ],
         "sell": [
           "MFI 61 높음",
@@ -547,9 +547,9 @@
       },
       "breakout": {
         "nearHigh": false,
-        "nearLow": false,
-        "position": 27,
-        "comment": "52주 중간 위치 (27%)"
+        "nearLow": true,
+        "position": 9,
+        "comment": "52주 신저가 근접 (9%)"
       },
       "volSurge": {
         "surge": false,
@@ -597,7 +597,7 @@
       "basis": [
         "RSI 45.0 · Williams%R -65.0 · MFI 61.1 — 지표 중립권",
         "외국인 -803,531주 · 기관 -201,753주 · OBV 상승",
-        "주봉 중립 · 27%"
+        "주봉 중립 · 52주 신저가 근접"
       ],
       "risk": [],
       "notes": [
@@ -613,9 +613,9 @@
       "change": -7400,
       "changePct": -3.96,
       "high52w": 374500,
-      "low52w": 102700,
+      "low52w": 169000,
       "opinion": "매수",
-      "score": 9,
+      "score": 10,
       "source": "네이버 금융",
       "intradayFlow": null,
       "micro": null,
@@ -648,7 +648,7 @@
         "type": "early",
         "label": "선취 매수 (추세 미확인)",
         "size": "1/3 물량",
-        "desc": "점수는 문턱 도달(+9≥5)이나 5일선 아래+분산 우세 — 추세 확인 전 소량만",
+        "desc": "점수는 문턱 도달(+10≥5)이나 5일선 아래+분산 우세 — 추세 확인 전 소량만",
         "stopLoss": 174115
       },
       "buyThreshold": {
@@ -661,15 +661,15 @@
             "v": 4
           },
           {
+            "k": "52주 위치",
+            "v": 2
+          },
+          {
             "k": "매크로",
             "v": 2.0
           },
           {
             "k": "RSI",
-            "v": 1
-          },
-          {
-            "k": "MACD",
             "v": 1
           }
         ]
@@ -680,15 +680,15 @@
           "v": 4
         },
         {
+          "k": "52주 위치",
+          "v": 2
+        },
+        {
           "k": "매크로",
           "v": 2.0
         },
         {
           "k": "RSI",
-          "v": 1
-        },
-        {
-          "k": "MACD",
           "v": 1
         }
       ],
@@ -1000,9 +1000,9 @@
       },
       "breakout": {
         "nearHigh": false,
-        "nearLow": false,
-        "position": 28,
-        "comment": "52주 중간 위치 (28%)"
+        "nearLow": true,
+        "position": 5,
+        "comment": "52주 신저가 근접 (5%)"
       },
       "volSurge": {
         "surge": false,
@@ -1050,7 +1050,7 @@
       "basis": [
         "RSI 40.0 · Williams%R -83.4 · MFI 53.4 — 다중 과매도",
         "외국인 -5,066,851주 · 기관 -1,142,104주 · OBV 상승",
-        "주봉 중립 · 28%"
+        "주봉 중립 · 52주 신저가 근접"
       ],
       "risk": [],
       "notes": [
@@ -1066,7 +1066,7 @@
       "change": -7200,
       "changePct": -4.65,
       "high52w": 438000,
-      "low52w": 86600,
+      "low52w": 120800,
       "opinion": "매수",
       "score": 8,
       "source": "네이버 금융",
@@ -1444,9 +1444,9 @@
       },
       "breakout": {
         "nearHigh": false,
-        "nearLow": false,
-        "position": 17,
-        "comment": "52주 중간 위치 (17%)"
+        "nearLow": true,
+        "position": 9,
+        "comment": "52주 신저가 근접 (9%)"
       },
       "volSurge": {
         "surge": false,
@@ -1494,7 +1494,7 @@
       "basis": [
         "RSI 47.7 · Williams%R -59.4 · MFI 61.0 — 지표 중립권",
         "외국인 -77,967주 · 기관 -65,944주 · OBV 상승",
-        "주봉 중립 · 17%"
+        "주봉 중립 · 52주 신저가 근접"
       ],
       "risk": [],
       "notes": [
@@ -1510,9 +1510,9 @@
       "change": -60000,
       "changePct": -6.15,
       "high52w": 2417000,
-      "low52w": 249000,
-      "opinion": "중립",
-      "score": 4,
+      "low52w": 743000,
+      "opinion": "매수",
+      "score": 5,
       "source": "네이버 금융",
       "intradayFlow": null,
       "micro": null,
@@ -1540,9 +1540,12 @@
         975000,
         915000
       ],
-      "nuance": "관찰 구간 (소량만)",
+      "nuance": "",
       "buyTrack": {
-        "type": "none"
+        "type": "confirm",
+        "label": "확인 매수",
+        "size": "계획 물량",
+        "desc": "합산 +5점 ≥ 문턱 5 (시장 우호 → 완화)"
       },
       "buyThreshold": {
         "buy": 5,
@@ -1554,16 +1557,16 @@
             "v": 4
           },
           {
+            "k": "52주 위치",
+            "v": 2
+          },
+          {
             "k": "MACD",
             "v": 1
           },
           {
             "k": "MFI",
             "v": -1
-          },
-          {
-            "k": "OBV",
-            "v": 1
           }
         ]
       },
@@ -1573,16 +1576,16 @@
           "v": 4
         },
         {
+          "k": "52주 위치",
+          "v": 2
+        },
+        {
           "k": "MACD",
           "v": 1
         },
         {
           "k": "MFI",
           "v": -1
-        },
-        {
-          "k": "OBV",
-          "v": 1
         }
       ],
       "macro": {
@@ -1610,7 +1613,7 @@
       "turnover": "",
       "chaseWarning": "",
       "marketBrake": "",
-      "flowRead": "신호는 중립이고 외국인은 이탈 중이에요. │ 서두르지 말고 수급 방향 전환을 확인 후 대응.",
+      "flowRead": "기술적으론 매수 신호지만 외국인은 5일째 이탈 중이에요. │ 주가 상승의 지속성이 의심되니 추격 말고 보수적으로.",
       "tradedAt": "2026-12-11",
       "fairValue": 2094737,
       "fairValueGap": 128.9,
@@ -1663,11 +1666,11 @@
         -0.17,
         -0.67
       ],
-      "suggestedPrice": 0,
-      "suggestedLabel": "해당없음",
-      "targetPrice": 0,
-      "targetPrice2": 0,
-      "stopLoss": 0,
+      "suggestedPrice": 915000,
+      "suggestedLabel": "매수 추천가",
+      "targetPrice": 988200,
+      "targetPrice2": 1038333,
+      "stopLoss": 946667,
       "rsi": 45.8,
       "rsiComment": "중립",
       "macd": -2.579,
@@ -1886,9 +1889,9 @@
       },
       "breakout": {
         "nearHigh": false,
-        "nearLow": false,
-        "position": 31,
-        "comment": "52주 중간 위치 (31%)"
+        "nearLow": true,
+        "position": 10,
+        "comment": "52주 신저가 근접 (10%)"
       },
       "volSurge": {
         "surge": false,
@@ -1900,13 +1903,13 @@
       "basis": [
         "RSI 45.8 · Williams%R -57.9 · MFI 61.4 — 지표 중립권",
         "외국인 -98,338주 · 기관 -93,837주 · OBV 상승",
-        "주봉 중립 · 31%"
+        "주봉 중립 · 52주 신저가 근접"
       ],
       "risk": [],
       "notes": [
-        "주봉·일봉 동시 매수 신호 확인 후 진입",
-        "외국인 순매수 전환 시 진입 검토",
-        "공매도 감소 + 거래량 증가 조합 주시"
+        "피봇 S1 지지 확인 후 분할 매수",
+        "OBV 수급 지속 확인",
+        "주봉 신호 일치 시 비중 확대"
       ],
       "noChart": false
     },
@@ -2356,9 +2359,9 @@
       "change": -6900,
       "changePct": -4.5,
       "high52w": 194500,
-      "low52w": 121400,
+      "low52w": 142300,
       "opinion": "매수",
-      "score": 8,
+      "score": 9,
       "source": "네이버 금융",
       "intradayFlow": null,
       "micro": null,
@@ -2391,7 +2394,7 @@
         "type": "early",
         "label": "선취 매수 (추세 미확인)",
         "size": "1/3 물량",
-        "desc": "점수는 문턱 도달(+8≥5)이나 5일선 아래+분산 우세 — 추세 확인 전 소량만",
+        "desc": "점수는 문턱 도달(+9≥5)이나 5일선 아래+분산 우세 — 추세 확인 전 소량만",
         "stopLoss": 141911
       },
       "buyThreshold": {
@@ -2408,12 +2411,12 @@
             "v": -2
           },
           {
-            "k": "볼린저 위치",
+            "k": "52주 위치",
             "v": 2
           },
           {
-            "k": "RSI",
-            "v": 1
+            "k": "볼린저 위치",
+            "v": 2
           }
         ]
       },
@@ -2427,12 +2430,12 @@
           "v": -2
         },
         {
-          "k": "볼린저 위치",
+          "k": "52주 위치",
           "v": 2
         },
         {
-          "k": "RSI",
-          "v": 1
+          "k": "볼린저 위치",
+          "v": 2
         }
       ],
       "macro": {
@@ -2446,8 +2449,8 @@
       "sigReasons": {
         "buy": [
           "MACD 상승(골든)",
-          "RSI 39 낮음",
-          "52주 하단(34%)"
+          "52주 저점권(8%)",
+          "RSI 39 낮음"
         ],
         "sell": [
           "OBV 하락(분산)",
@@ -2737,9 +2740,9 @@
       },
       "breakout": {
         "nearHigh": false,
-        "nearLow": false,
-        "position": 34,
-        "comment": "52주 중간 위치 (34%)"
+        "nearLow": true,
+        "position": 8,
+        "comment": "52주 신저가 근접 (8%)"
       },
       "volSurge": {
         "surge": false,
@@ -2787,7 +2790,7 @@
       "basis": [
         "RSI 39.3 · Williams%R -92.8 · MFI 47.0 — 다중 과매도",
         "외국인 -39,138주 · 기관 -239,686주 · OBV 하락",
-        "주봉 중립 · 34%"
+        "주봉 중립 · 52주 신저가 근접"
       ],
       "risk": [],
       "notes": [
@@ -2803,9 +2806,9 @@
       "change": -1100,
       "changePct": -1.5,
       "high52w": 139500,
-      "low52w": 52400,
+      "low52w": 63500,
       "opinion": "매수",
-      "score": 5,
+      "score": 6,
       "source": "네이버 금융",
       "intradayFlow": null,
       "micro": null,
@@ -2838,7 +2841,7 @@
         "type": "confirm",
         "label": "확인 매수",
         "size": "계획 물량",
-        "desc": "합산 +5점 ≥ 문턱 5 (시장 우호 → 완화)"
+        "desc": "합산 +6점 ≥ 문턱 5 (시장 우호 → 완화)"
       },
       "buyThreshold": {
         "buy": 5,
@@ -3182,8 +3185,8 @@
       "breakout": {
         "nearHigh": false,
         "nearLow": false,
-        "position": 23,
-        "comment": "52주 중간 위치 (23%)"
+        "position": 12,
+        "comment": "52주 중간 위치 (12%)"
       },
       "volSurge": {
         "surge": false,
@@ -3231,7 +3234,7 @@
       "basis": [
         "RSI 47.1 · Williams%R -38.1 · MFI 71.8 — 지표 중립권",
         "외국인 -38,659주 · 기관 +138,031주 · OBV 상승",
-        "주봉 중립 · 23%"
+        "주봉 중립 · 12%"
       ],
       "risk": [],
       "notes": [
