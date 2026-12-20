@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-21 05:25:17 KST",
-  "updatedTime": "05:25",
+  "updatedAt": "2026-12-21 05:30:23 KST",
+  "updatedTime": "05:30",
   "kospi": {
     "price": 5150.48,
     "change": -3.18,
@@ -16,7 +16,7 @@
     "nasdaq": {
       "name": "나스닥 선물",
       "price": 28118.25,
-      "pct": 1.63
+      "pct": 0.0
     },
     "fx": {
       "name": "원/달러 환율",
@@ -124,23 +124,23 @@
       "pct": 2.86
     },
     "summary": {
-      "mood": "favorable",
-      "label": "우호적",
-      "score": 1.9,
-      "advice": "미국 기술주 강세. 갭상승 가능성. 추격매수는 신중히, 눌림목 기다리는 것도 방법이에요.",
-      "buyThreshold": 5,
-      "thresholdNote": "시장 우호 — 문턱 5로 완화 (반 박자 빠른 진입)",
+      "mood": "neutral",
+      "label": "중립",
+      "score": 0.3,
+      "advice": "미국 시장 보합. 평소 전략대로 지지선·신호 중심으로 대응하세요.",
+      "buyThreshold": 6,
+      "thresholdNote": "기본 문턱 6",
       "cnyNote": "위안은 안정인데 원화만 약세 — 한국 고유 악재 가능성. 외국인 이탈 신호일 수 있어 더 주의."
     },
     "forecast": {
       "kospi": {
-        "dir": "상승",
-        "strength": "중",
-        "color": "#00c896",
-        "bias": 0.6,
-        "low": 0.1,
-        "high": 1.1,
-        "text": "상승 경향 중 (대략 +0.6% 안팎)"
+        "dir": "보합",
+        "strength": "약",
+        "color": "#9ab",
+        "bias": 0.1,
+        "low": -0.4,
+        "high": 0.6,
+        "text": "보합 경향 약 (대략 +0.1% 안팎)"
       },
       "semi": {
         "dir": "보합",
@@ -209,9 +209,9 @@
         "type": "none"
       },
       "buyThreshold": {
-        "buy": 5,
+        "buy": 6,
         "sell": -5,
-        "label": "시장 우호 → 완화",
+        "label": "기본",
         "drivers": [
           {
             "k": "52주 위치",
@@ -651,12 +651,12 @@
         "type": "confirm",
         "label": "확인 매수",
         "size": "계획 물량",
-        "desc": "합산 +10점 ≥ 문턱 5 (시장 우호 → 완화)"
+        "desc": "합산 +10점 ≥ 문턱 6 (기본)"
       },
       "buyThreshold": {
-        "buy": 5,
+        "buy": 6,
         "sell": -5,
-        "label": "시장 우호 → 완화",
+        "label": "기본",
         "drivers": [
           {
             "k": "레짐 가중(횡보)",
@@ -1097,12 +1097,12 @@
         "type": "confirm",
         "label": "확인 매수",
         "size": "계획 물량",
-        "desc": "합산 +10점 ≥ 문턱 5 (시장 우호 → 완화)"
+        "desc": "합산 +10점 ≥ 문턱 6 (기본)"
       },
       "buyThreshold": {
-        "buy": 5,
+        "buy": 6,
         "sell": -5,
-        "label": "시장 우호 → 완화",
+        "label": "기본",
         "drivers": [
           {
             "k": "강세 다이버전스",
@@ -1141,10 +1141,8 @@
         }
       ],
       "macro": {
-        "adj": 0.2,
-        "parts": [
-          "나스닥선물 +1.63% → +0.2"
-        ]
+        "adj": 0.0,
+        "parts": []
       },
       "sigReasons": {
         "buy": [
@@ -1543,12 +1541,12 @@
         "type": "confirm",
         "label": "확인 매수",
         "size": "계획 물량",
-        "desc": "합산 +11점 ≥ 문턱 5 (시장 우호 → 완화)"
+        "desc": "합산 +11점 ≥ 문턱 6 (기본)"
       },
       "buyThreshold": {
-        "buy": 5,
+        "buy": 6,
         "sell": -5,
-        "label": "시장 우호 → 완화",
+        "label": "기본",
         "drivers": [
           {
             "k": "강세 다이버전스",
@@ -1948,14 +1946,14 @@
         265000,
         274500
       ],
-      "nuance": "관찰 구간 (소량만)",
+      "nuance": "관찰 — 신호 부족",
       "buyTrack": {
         "type": "none"
       },
       "buyThreshold": {
-        "buy": 6,
+        "buy": 7,
         "sell": -5,
-        "label": "시장 우호 → 완화 · 종목 신뢰 보정 +1",
+        "label": "기본 · 종목 신뢰 보정 +1",
         "drivers": [
           {
             "k": "OBV",
@@ -2386,12 +2384,12 @@
         "type": "confirm",
         "label": "확인 매수",
         "size": "계획 물량",
-        "desc": "합산 +13점 ≥ 문턱 5 (시장 우호 → 완화)"
+        "desc": "합산 +13점 ≥ 문턱 6 (기본)"
       },
       "buyThreshold": {
-        "buy": 5,
+        "buy": 6,
         "sell": -5,
-        "label": "시장 우호 → 완화",
+        "label": "기본",
         "drivers": [
           {
             "k": "강세 다이버전스",
@@ -2836,12 +2834,12 @@
         "type": "confirm",
         "label": "확인 매수",
         "size": "계획 물량",
-        "desc": "합산 +9점 ≥ 문턱 5 (시장 우호 → 완화)"
+        "desc": "합산 +9점 ≥ 문턱 6 (기본)"
       },
       "buyThreshold": {
-        "buy": 5,
+        "buy": 6,
         "sell": -5,
-        "label": "시장 우호 → 완화",
+        "label": "기본",
         "drivers": [
           {
             "k": "강세 다이버전스",
@@ -3253,7 +3251,7 @@
       "high52w": 304000,
       "low52w": 144900,
       "opinion": "매수",
-      "score": 10,
+      "score": 9,
       "source": "네이버 금융",
       "intradayFlow": null,
       "micro": null,
@@ -3286,12 +3284,12 @@
         "type": "confirm",
         "label": "확인 매수",
         "size": "계획 물량",
-        "desc": "합산 +10점 ≥ 문턱 5 (시장 우호 → 완화)"
+        "desc": "합산 +9점 ≥ 문턱 6 (기본)"
       },
       "buyThreshold": {
-        "buy": 5,
+        "buy": 6,
         "sell": -5,
-        "label": "시장 우호 → 완화",
+        "label": "기본",
         "drivers": [
           {
             "k": "레짐 가중(횡보)",
@@ -3330,9 +3328,8 @@
         }
       ],
       "macro": {
-        "adj": 0.7,
+        "adj": 0.2,
         "parts": [
-          "나스닥선물 +1.63% → +0.5",
           "알파벳 +0.92% → +0.2"
         ]
       },
@@ -3721,14 +3718,14 @@
         46200,
         45650
       ],
-      "nuance": "관찰 구간 (소량만)",
+      "nuance": "관찰 — 신호 부족",
       "buyTrack": {
         "type": "none"
       },
       "buyThreshold": {
-        "buy": 5,
+        "buy": 6,
         "sell": -5,
-        "label": "시장 우호 → 완화",
+        "label": "기본",
         "drivers": [
           {
             "k": "약세 다이버전스",
@@ -3767,10 +3764,9 @@
         }
       ],
       "macro": {
-        "adj": 0.8,
+        "adj": 0.6,
         "parts": [
-          "스포티파이 +2.86% → +0.6",
-          "나스닥선물 +1.63% → +0.2"
+          "스포티파이 +2.86% → +0.6"
         ]
       },
       "sigReasons": {
