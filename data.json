@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-28 02:15:32 KST",
-  "updatedTime": "02:15",
+  "updatedAt": "2026-12-28 02:20:22 KST",
+  "updatedTime": "02:20",
   "kospi": {
     "price": 5246.43,
     "change": 22.99,
@@ -173,9 +173,9 @@
       "change": -2000,
       "changePct": -0.17,
       "high52w": 2987000,
-      "low52w": 625000,
-      "opinion": "매도",
-      "score": -5,
+      "low52w": 1022000,
+      "opinion": "중립",
+      "score": -4,
       "source": "네이버 금융",
       "intradayFlow": null,
       "micro": null,
@@ -203,7 +203,7 @@
         1177000,
         1175000
       ],
-      "nuance": "",
+      "nuance": "매도 우위 (문턱 근접)",
       "buyTrack": {
         "type": "none"
       },
@@ -217,16 +217,16 @@
             "v": -2
           },
           {
+            "k": "52주 위치",
+            "v": 2
+          },
+          {
             "k": "레짐 가중(하락추세)",
             "v": -2.0
           },
           {
             "k": "매크로",
             "v": -1.3
-          },
-          {
-            "k": "MACD",
-            "v": 1
           }
         ]
       },
@@ -236,16 +236,16 @@
           "v": -2
         },
         {
+          "k": "52주 위치",
+          "v": 2
+        },
+        {
           "k": "레짐 가중(하락추세)",
           "v": -2.0
         },
         {
           "k": "매크로",
           "v": -1.3
-        },
-        {
-          "k": "MACD",
-          "v": 1
         }
       ],
       "macro": {
@@ -260,7 +260,7 @@
         "buy": [
           "MACD 상승(골든)",
           "OBV 상승(매집)",
-          "52주 하단(23%)"
+          "52주 저점권(8%)"
         ],
         "sell": [
           "일목 매도",
@@ -273,7 +273,7 @@
       "turnover": "",
       "chaseWarning": "",
       "marketBrake": "",
-      "flowRead": "신호·외국인 수급 모두 약세예요. │ 진입은 자제하고 관망이 안전.",
+      "flowRead": "신호는 중립이고 외국인은 이탈 중이에요. │ 서두르지 말고 수급 방향 전환을 확인 후 대응.",
       "tradedAt": "2026-12-24",
       "fairValue": 2920952,
       "fairValueGap": 148.6,
@@ -326,11 +326,11 @@
         -0.77,
         -0.62
       ],
-      "suggestedPrice": 1198500,
-      "suggestedLabel": "매도 추천가",
-      "targetPrice": 1081000,
-      "targetPrice2": 1034000,
-      "stopLoss": 1233750,
+      "suggestedPrice": 0,
+      "suggestedLabel": "해당없음",
+      "targetPrice": 0,
+      "targetPrice2": 0,
+      "stopLoss": 0,
       "rsi": 45.5,
       "rsiComment": "중립",
       "macd": -1.453,
@@ -544,9 +544,9 @@
       },
       "breakout": {
         "nearHigh": false,
-        "nearLow": false,
-        "position": 23,
-        "comment": "52주 중간 위치 (23%)"
+        "nearLow": true,
+        "position": 8,
+        "comment": "52주 신저가 근접 (8%)"
       },
       "volSurge": {
         "surge": false,
@@ -554,17 +554,53 @@
         "comment": "거래량 평이 (0.54x)"
       },
       "news": [],
-      "dart": [],
+      "dart": [
+        {
+          "title": "동일인등출자계열회사와의상품ㆍ용역거래",
+          "date": "20261224",
+          "important": false,
+          "corp": "SK하이닉스",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000239"
+        },
+        {
+          "title": "특수관계인과의내부거래",
+          "date": "20261224",
+          "important": false,
+          "corp": "SK하이닉스",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000228"
+        },
+        {
+          "title": "동일인등출자계열회사와의상품ㆍ용역거래",
+          "date": "20261224",
+          "important": false,
+          "corp": "SK하이닉스",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000217"
+        },
+        {
+          "title": "특수관계인과의내부거래",
+          "date": "20261224",
+          "important": false,
+          "corp": "SK하이닉스",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000206"
+        },
+        {
+          "title": "동일인등출자계열회사와의상품ㆍ용역거래",
+          "date": "20261224",
+          "important": false,
+          "corp": "SK하이닉스",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000202"
+        }
+      ],
       "basis": [
         "RSI 45.5 · Williams%R -63.5 · MFI 48.2 — 지표 중립권",
         "외국인 -125,529주 · 기관 +386,821주 · OBV 상승",
-        "주봉 중립 · 23%"
+        "주봉 중립 · 52주 신저가 근접"
       ],
       "risk": [],
       "notes": [
-        "피봇 R1 저항 확인 후 분할 매도",
-        "공매도 상승 시 매도 강화",
-        "주봉 데드크로스 확인 후 매도"
+        "주봉·일봉 동시 매수 신호 확인 후 진입",
+        "외국인 순매수 전환 시 진입 검토",
+        "공매도 감소 + 거래량 증가 조합 주시"
       ],
       "noChart": false
     },
@@ -574,9 +610,9 @@
       "change": 3100,
       "changePct": 1.71,
       "high52w": 374500,
-      "low52w": 118200,
+      "low52w": 166700,
       "opinion": "매수",
-      "score": 8,
+      "score": 9,
       "source": "네이버 금융",
       "intradayFlow": null,
       "micro": null,
@@ -609,7 +645,7 @@
         "type": "confirm",
         "label": "확인 매수",
         "size": "계획 물량",
-        "desc": "합산 +8점 ≥ 문턱 7 (시장 비우호 → 강화)"
+        "desc": "합산 +9점 ≥ 문턱 7 (시장 비우호 → 강화)"
       },
       "buyThreshold": {
         "buy": 7,
@@ -625,11 +661,11 @@
             "v": 3.0
           },
           {
-            "k": "MACD",
-            "v": 1
+            "k": "52주 위치",
+            "v": 2
           },
           {
-            "k": "MFI",
+            "k": "MACD",
             "v": 1
           }
         ]
@@ -644,11 +680,11 @@
           "v": 3.0
         },
         {
-          "k": "MACD",
-          "v": 1
+          "k": "52주 위치",
+          "v": 2
         },
         {
-          "k": "MFI",
+          "k": "MACD",
           "v": 1
         }
       ],
@@ -950,9 +986,9 @@
       },
       "breakout": {
         "nearHigh": false,
-        "nearLow": false,
-        "position": 26,
-        "comment": "52주 중간 위치 (26%)"
+        "nearLow": true,
+        "position": 8,
+        "comment": "52주 신저가 근접 (8%)"
       },
       "volSurge": {
         "surge": false,
@@ -960,11 +996,47 @@
         "comment": "거래량 평이 (0.7x)"
       },
       "news": [],
-      "dart": [],
+      "dart": [
+        {
+          "title": "주식등의대량보유상황보고서(일반)",
+          "date": "20261218",
+          "important": false,
+          "corp": "삼성전자",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000460"
+        },
+        {
+          "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+          "date": "20261215",
+          "important": false,
+          "corp": "삼성전자",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000185"
+        },
+        {
+          "title": "최대주주등소유주식변동신고서              ",
+          "date": "20261209",
+          "important": false,
+          "corp": "삼성전자",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800598"
+        },
+        {
+          "title": "타법인주식및출자증권취득결정              ",
+          "date": "20261209",
+          "important": false,
+          "corp": "삼성전자",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800008"
+        },
+        {
+          "title": "유상증자결정(종속회사의주요경영사항)              ",
+          "date": "20261209",
+          "important": true,
+          "corp": "삼성전자",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800011"
+        }
+      ],
       "basis": [
         "RSI 47.1 · Williams%R -37.0 · MFI 39.7 — 지표 중립권",
         "외국인 -520,470주 · 기관 +3,004,961주 · OBV 상승",
-        "주봉 중립 · 26%"
+        "주봉 중립 · 52주 신저가 근접"
       ],
       "risk": [],
       "notes": [
@@ -980,9 +1052,9 @@
       "change": 9100,
       "changePct": 5.4,
       "high52w": 438000,
-      "low52w": 86600,
+      "low52w": 120800,
       "opinion": "중립",
-      "score": 6,
+      "score": 5,
       "source": "네이버 금융",
       "intradayFlow": null,
       "micro": null,
@@ -1036,8 +1108,8 @@
             "v": 2
           },
           {
-            "k": "볼린저 위치",
-            "v": -2
+            "k": "52주 위치",
+            "v": 2
           }
         ]
       },
@@ -1055,8 +1127,8 @@
           "v": 2
         },
         {
-          "k": "볼린저 위치",
-          "v": -2
+          "k": "52주 위치",
+          "v": 2
         }
       ],
       "macro": {
@@ -1082,7 +1154,7 @@
       "marginCallRisk": "",
       "turnover": "",
       "chaseWarning": "",
-      "marketBrake": "",
+      "marketBrake": "시장 비우호적 — 매수 신호 보류",
       "flowRead": "신호는 중립이고 외국인은 이탈 중이에요. │ 서두르지 말고 수급 방향 전환을 확인 후 대응.",
       "tradedAt": "2026-12-24",
       "fairValue": 244167,
@@ -1358,8 +1430,8 @@
       "breakout": {
         "nearHigh": false,
         "nearLow": false,
-        "position": 26,
-        "comment": "52주 중간 위치 (26%)"
+        "position": 18,
+        "comment": "52주 중간 위치 (18%)"
       },
       "volSurge": {
         "surge": false,
@@ -1367,11 +1439,47 @@
         "comment": "거래량 평이 (1.25x)"
       },
       "news": [],
-      "dart": [],
+      "dart": [
+        {
+          "title": "주주명부폐쇄기간또는기준일설정              ",
+          "date": "20261215",
+          "important": false,
+          "corp": "LG전자",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215800119"
+        },
+        {
+          "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
+          "date": "20261130",
+          "important": true,
+          "corp": "LG전자",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000473"
+        },
+        {
+          "title": "주식소각결정              ",
+          "date": "20261119",
+          "important": false,
+          "corp": "LG전자",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261119800519"
+        },
+        {
+          "title": "기업가치제고계획예고(안내공시)              ",
+          "date": "20261119",
+          "important": false,
+          "corp": "LG전자",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261119800427"
+        },
+        {
+          "title": "동일인등출자계열회사와의상품ㆍ용역거래",
+          "date": "20261119",
+          "important": false,
+          "corp": "LG전자",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261119000241"
+        }
+      ],
       "basis": [
         "RSI 65.7 · Williams%R -5.8 · MFI 69.4 — 다중 과매수 주의",
         "외국인 -34,453주 · 기관 +322,195주 · OBV 상승",
-        "주봉 중립 · 26%"
+        "주봉 중립 · 18%"
       ],
       "risk": [],
       "notes": [
@@ -1387,9 +1495,9 @@
       "change": 3000,
       "changePct": 0.32,
       "high52w": 2417000,
-      "low52w": 251000,
+      "low52w": 743000,
       "opinion": "중립",
-      "score": -1,
+      "score": 0,
       "source": "네이버 금융",
       "intradayFlow": null,
       "micro": null,
@@ -1417,7 +1525,7 @@
         929000,
         932000
       ],
-      "nuance": "약한 매도 우위",
+      "nuance": "완전 중립 (관망)",
       "buyTrack": {
         "type": "none"
       },
@@ -1431,16 +1539,16 @@
             "v": -2
           },
           {
+            "k": "52주 위치",
+            "v": 2
+          },
+          {
             "k": "MACD",
             "v": 1
           },
           {
             "k": "ADX",
             "v": 1
-          },
-          {
-            "k": "SAR",
-            "v": -1
           }
         ]
       },
@@ -1450,16 +1558,16 @@
           "v": -2
         },
         {
+          "k": "52주 위치",
+          "v": 2
+        },
+        {
           "k": "MACD",
           "v": 1
         },
         {
           "k": "ADX",
           "v": 1
-        },
-        {
-          "k": "SAR",
-          "v": -1
         }
       ],
       "macro": {
@@ -1472,7 +1580,7 @@
       "sigReasons": {
         "buy": [
           "MACD 상승(골든)",
-          "52주 하단(31%)"
+          "52주 저점권(11%)"
         ],
         "sell": [
           "OBV 하락(분산)",
@@ -1757,8 +1865,8 @@
       "breakout": {
         "nearHigh": false,
         "nearLow": false,
-        "position": 31,
-        "comment": "52주 중간 위치 (31%)"
+        "position": 11,
+        "comment": "52주 중간 위치 (11%)"
       },
       "volSurge": {
         "surge": false,
@@ -1770,7 +1878,7 @@
       "basis": [
         "RSI 48.2 · Williams%R -52.3 · MFI 48.4 — 지표 중립권",
         "외국인 +14,770주 · 기관 +41,705주 · OBV 하락",
-        "주봉 중립 · 31%"
+        "주봉 중립 · 11%"
       ],
       "risk": [],
       "notes": [
@@ -2172,7 +2280,43 @@
         "comment": "거래량 증가 (1.82x)"
       },
       "news": [],
-      "dart": [],
+      "dart": [
+        {
+          "title": "특수관계인으로부터기타유가증권매수",
+          "date": "20261224",
+          "important": false,
+          "corp": "현대자동차",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000399"
+        },
+        {
+          "title": "기타경영사항(자율공시)              (배당기준일 변경 안내)",
+          "date": "20261215",
+          "important": true,
+          "corp": "현대자동차",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801234"
+        },
+        {
+          "title": "주주명부폐쇄기간또는기준일설정              ",
+          "date": "20261215",
+          "important": false,
+          "corp": "현대자동차",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801156"
+        },
+        {
+          "title": "특수관계인으로부터기타유가증권매수",
+          "date": "20261211",
+          "important": false,
+          "corp": "현대자동차",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000544"
+        },
+        {
+          "title": "영업(잠정)실적(공정공시)              ",
+          "date": "20261201",
+          "important": true,
+          "corp": "현대자동차",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800598"
+        }
+      ],
       "basis": [
         "RSI 71.0 · Williams%R -14.6 · MFI 74.8 — 다중 과매수 주의",
         "외국인 -14,227주 · 기관 +84,681주 · OBV 상승",
@@ -2192,7 +2336,7 @@
       "change": 1000,
       "changePct": 0.7,
       "high52w": 194500,
-      "low52w": 121400,
+      "low52w": 128100,
       "opinion": "중립",
       "score": 4,
       "source": "네이버 금융",
@@ -2570,8 +2714,8 @@
       "breakout": {
         "nearHigh": false,
         "nearLow": false,
-        "position": 31,
-        "comment": "52주 중간 위치 (31%)"
+        "position": 23,
+        "comment": "52주 중간 위치 (23%)"
       },
       "volSurge": {
         "surge": false,
@@ -2579,11 +2723,47 @@
         "comment": "거래량 평이 (0.3x)"
       },
       "news": [],
-      "dart": [],
+      "dart": [
+        {
+          "title": "기업설명회(IR)개최(안내공시)              ",
+          "date": "20261224",
+          "important": false,
+          "corp": "KB금융",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800215"
+        },
+        {
+          "title": "신탁계약해지결과보고서",
+          "date": "20261216",
+          "important": false,
+          "corp": "KB금융",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000385"
+        },
+        {
+          "title": "[기재정정]주식소각결정              ",
+          "date": "20261216",
+          "important": false,
+          "corp": "KB금융",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216801575"
+        },
+        {
+          "title": "주요사항보고서(자기주식취득신탁계약해지결정)",
+          "date": "20261216",
+          "important": true,
+          "corp": "KB금융",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000274"
+        },
+        {
+          "title": "[기재정정]일괄신고서",
+          "date": "20261210",
+          "important": false,
+          "corp": "KB금융",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000405"
+        }
+      ],
       "basis": [
         "RSI 46.3 · Williams%R -47.6 · MFI 45.3 — 지표 중립권",
         "외국인 -18,992주 · 기관 +30,145주 · OBV 상승",
-        "주봉 중립 · 31%"
+        "주봉 중립 · 23%"
       ],
       "risk": [],
       "notes": [
@@ -2599,9 +2779,9 @@
       "change": 2500,
       "changePct": 3.4,
       "high52w": 139500,
-      "low52w": 52600,
-      "opinion": "중립",
-      "score": 6,
+      "low52w": 63500,
+      "opinion": "매수",
+      "score": 8,
       "source": "네이버 금융",
       "intradayFlow": null,
       "micro": null,
@@ -2629,13 +2809,12 @@
         73500,
         76000
       ],
-      "nuance": "관찰 구간 (소량만)",
+      "nuance": "",
       "buyTrack": {
-        "type": "early",
-        "label": "선취 매수",
-        "size": "1/3 물량",
-        "desc": "선행 신호 2개 결집 — 손절가 66,801원 필수",
-        "stopLoss": 66801
+        "type": "confirm",
+        "label": "확인 매수",
+        "size": "계획 물량",
+        "desc": "합산 +8점 ≥ 문턱 7 (시장 비우호 → 강화)"
       },
       "buyThreshold": {
         "buy": 7,
@@ -2655,8 +2834,8 @@
             "v": 2
           },
           {
-            "k": "볼린저 위치",
-            "v": -2
+            "k": "52주 위치",
+            "v": 2
           }
         ]
       },
@@ -2674,8 +2853,8 @@
           "v": 2
         },
         {
-          "k": "볼린저 위치",
-          "v": -2
+          "k": "52주 위치",
+          "v": 2
         }
       ],
       "macro": {
@@ -2698,8 +2877,8 @@
       "marginCallRisk": "",
       "turnover": "🔄 물갈이 진행 — 개인 투매를 외국인·기관이 흡수 중",
       "chaseWarning": "",
-      "marketBrake": "시장 비우호적 — 매수 신호 보류",
-      "flowRead": "신호는 중립이나 외국인은 5일째 매집 중이에요. │ 수급은 우호적, 지지구간 확인하며 분할 접근.",
+      "marketBrake": "시장 비우호적 — 신중 진입 권장",
+      "flowRead": "신호·외국인 수급 모두 매수 우위로 방향이 일치해요. │ 신뢰도 높은 편, 지지구간 분할매수로 접근.",
       "tradedAt": "2026-12-24",
       "fairValue": 121385,
       "fairValueGap": 59.7,
@@ -2752,11 +2931,11 @@
         0.71,
         -0.14
       ],
-      "suggestedPrice": 0,
-      "suggestedLabel": "해당없음",
-      "targetPrice": 0,
-      "targetPrice2": 0,
-      "stopLoss": 0,
+      "suggestedPrice": 76000,
+      "suggestedLabel": "매수 추천가",
+      "targetPrice": 82080,
+      "targetPrice2": 74567,
+      "stopLoss": 72633,
       "rsi": 58.2,
       "rsiComment": "중립",
       "macd": -0.13,
@@ -2800,13 +2979,10 @@
         "comment": "거래대금 평이 (0.9배)"
       },
       "cautiousEntry": {
-        "entry": true,
-        "signals": [
-          "일목균형표 강세",
-          "파라볼릭 SAR 상승"
-        ],
-        "reason": "중립이지만 선행 매수 신호 2개 확인 — 1/3 물량 선취 검토 (손절가 필수)",
-        "stopLoss": 66801
+        "entry": false,
+        "signals": [],
+        "reason": "",
+        "stopLoss": 0
       },
       "overheat": {
         "level": "none",
@@ -2974,8 +3150,8 @@
       "breakout": {
         "nearHigh": false,
         "nearLow": false,
-        "position": 27,
-        "comment": "52주 중간 위치 (27%)"
+        "position": 16,
+        "comment": "52주 중간 위치 (16%)"
       },
       "volSurge": {
         "surge": false,
@@ -2983,17 +3159,53 @@
         "comment": "거래량 평이 (0.86x)"
       },
       "news": [],
-      "dart": [],
+      "dart": [
+        {
+          "title": "최대주주등소유주식변동신고서              ",
+          "date": "20261221",
+          "important": false,
+          "corp": "SK텔레콤",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800514"
+        },
+        {
+          "title": "특수관계인과의내부거래",
+          "date": "20261218",
+          "important": false,
+          "corp": "SK텔레콤",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000033"
+        },
+        {
+          "title": "특수관계인과의내부거래",
+          "date": "20261218",
+          "important": false,
+          "corp": "SK텔레콤",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000032"
+        },
+        {
+          "title": "동일인등출자계열회사와의상품ㆍ용역거래",
+          "date": "20261218",
+          "important": false,
+          "corp": "SK텔레콤",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000030"
+        },
+        {
+          "title": "[기재정정]특수관계인에대한증여",
+          "date": "20261218",
+          "important": false,
+          "corp": "SK텔레콤",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000029"
+        }
+      ],
       "basis": [
         "RSI 58.2 · Williams%R -21.3 · MFI 60.1 — 지표 중립권",
         "외국인 +169,019주 · 기관 +131,556주 · OBV 상승",
-        "주봉 중립 · 27%"
+        "주봉 중립 · 16%"
       ],
       "risk": [],
       "notes": [
-        "주봉·일봉 동시 매수 신호 확인 후 진입",
-        "외국인 순매수 전환 시 진입 검토",
-        "공매도 감소 + 거래량 증가 조합 주시"
+        "피봇 S1 지지 확인 후 분할 매수",
+        "OBV 수급 지속 확인",
+        "주봉 신호 일치 시 비중 확대"
       ],
       "noChart": false
     },
@@ -3379,7 +3591,43 @@
         "comment": "거래량 평이 (0.81x)"
       },
       "news": [],
-      "dart": [],
+      "dart": [
+        {
+          "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+          "date": "20261217",
+          "important": false,
+          "corp": "NAVER",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000401"
+        },
+        {
+          "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+          "date": "20261217",
+          "important": false,
+          "corp": "NAVER",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000396"
+        },
+        {
+          "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+          "date": "20261217",
+          "important": false,
+          "corp": "NAVER",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000391"
+        },
+        {
+          "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+          "date": "20261217",
+          "important": false,
+          "corp": "NAVER",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000387"
+        },
+        {
+          "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+          "date": "20261217",
+          "important": false,
+          "corp": "NAVER",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000379"
+        }
+      ],
       "basis": [
         "RSI 46.1 · Williams%R -42.0 · MFI 53.0 — 지표 중립권",
         "외국인 +19,608주 · 기관 +68,620주 · OBV 상승",
@@ -3782,7 +4030,43 @@
         "comment": "거래량 평이 (0.29x)"
       },
       "news": [],
-      "dart": [],
+      "dart": [
+        {
+          "title": "주주명부폐쇄기간또는기준일설정              ",
+          "date": "20261214",
+          "important": false,
+          "corp": "JYP Ent.",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214901003"
+        },
+        {
+          "title": "주식등의대량보유상황보고서(약식)",
+          "date": "20261126",
+          "important": false,
+          "corp": "JYP Ent.",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000418"
+        },
+        {
+          "title": "분기보고서 (2026.09)",
+          "date": "20261113",
+          "important": true,
+          "corp": "JYP Ent.",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001566"
+        },
+        {
+          "title": "주식등의대량보유상황보고서(약식)",
+          "date": "20261111",
+          "important": false,
+          "corp": "JYP Ent.",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261111000401"
+        },
+        {
+          "title": "연결재무제표기준영업(잠정)실적(공정공시)              ",
+          "date": "20261111",
+          "important": true,
+          "corp": "JYP Ent.",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261111900490"
+        }
+      ],
       "basis": [
         "RSI 52.5 · Williams%R -58.6 · MFI 48.2 — 지표 중립권",
         "외국인 +6,110주 · 기관 -1,486주 · OBV 상승",
